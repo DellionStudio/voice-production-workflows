@@ -11,7 +11,7 @@ Audio Technology studies at SAE Institute New York; Critical Listening 1 and Mus
 
 | Project | Contribution and purpose | Reference |
 | --- | --- | --- |
-| The Worship Experience (March 2026, Trinity Methodist Church, Brooklyn) | Recorded my own voiceover and used ElevenLabs to refine its performance for a promotional ad. | Promotional voiceover case study |
+| The Worship Experience (March 2026, Trinity Methodist Church, Brooklyn) | Recorded my own voiceover and used ElevenLabs to refine its performance for a promotional ad. | [Watch the released promo on YouTube](https://youtube.com/shorts/NdumRE22v4o?is=C8mdy32hjoFijOL4) |
 | Live-performance broadcast intro (December 2026) | Produced a scripted news-anchor voice using ElevenLabs, then edited the talking-head presentation in CapCut for the live-performance introduction. | Private client commission; finished video not redistributed |
 | Black with Benefits (BWB, 2026) | Created the voice of young Hassan for a flashback using ElevenLabs voice transformation. An adult performer voiced the character, and the production needed a convincing younger version when a child actor was unavailable. | [Official series on Apple Podcasts](https://podcasts.apple.com/us/podcast/black-with-benefits/id6811143588) · [Public episode on Acast](https://shows.acast.com/black-with-benefits/episodes/term-and-conditions); links are series references, not identified flashback excerpts. |
 | Podcast dialogue continuity | Targeted restoration and replacement of small missing dialogue fragments, when appropriate and authorized, as part of a broader post-production workflow. | Selected published work linked below |
