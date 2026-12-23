@@ -1,14 +1,28 @@
 # Voice Production Workflows | DELLION
 
 **Rondell Patterson · Audio engineer and sound designer**  
-Technical notes based on my production practice, documented December 2026. [Portfolio](https://www.dellionmusic.com/portfolio)
+Technical notes and selected production applications, documented December 2026. [Professional portfolio](https://www.dellionmusic.com/portfolio)
 
-## Applications
+## Critical listening and technical background
 
-- **Broadcast-style narration:** scripted news-style voice for a client's live-performance introduction, produced with ElevenLabs and edited to a talking-head presentation in CapCut (December 2026).
-- **Character continuity:** voice transformation for a narrative production when an adult performer needed to portray a younger version of the same character.
-- **Dialogue continuity:** repair isolated dropouts in otherwise usable recorded dialogue, using an authorized voice and minimal replacement where appropriate.
-- **Sound-to-picture:** adapt the timing and delivery of narration to a finished edit, or use recorded vocal and musical tempo as references in animated music promos.
+Audio Technology studies at SAE Institute New York; Critical Listening 1 and Music Theory 101 through Berklee Online. Avid Pro Tools certified, with production sound training through IATSE Local 52 / MediaMKRS. Experience in professional audio post, voice editing, live sound, music production and guiding engineers and interns informs the methods below.
+
+## Selected voice production applications
+
+| Project | Contribution and purpose | Reference |
+| --- | --- | --- |
+| The Worship Experience (March 2026, Trinity Methodist Church, Brooklyn) | Recorded my own voiceover and used ElevenLabs to refine its performance for a promotional ad. | Promotional voiceover case study |
+| Live-performance broadcast intro (December 2026) | Produced a scripted news-anchor voice using ElevenLabs, then edited the talking-head presentation in CapCut for the live-performance introduction. | Private client commission; finished video not redistributed |
+| Narrative character production | Voice transformation to create a younger-sounding version of an adult performer's character for a flashback. | Private production assets withheld |
+| Podcast dialogue continuity | Targeted restoration and replacement of small missing dialogue fragments, when appropriate and authorized, as part of a broader post-production workflow. | Selected published work linked below |
+| Johnny Rebel — Parang Folk Song | Isolated human-recorded vocal and song tempo used as synchronization references for animation. The vocal and music were not AI-generated. | [Case study and official release](https://github.com/DellionStudio/audio-production-workflows/blob/main/parang-folk-song-case-study.md) |
+
+### Selected released audio-post projects
+
+- [Ben & Jerry’s Into the Mix: Kyle Mesteth — Building Community One Skateboard at a Time](https://podcasts.apple.com/us/podcast/kyle-mesteth-building-community-one-skateboard-at-a-time/id1529667681?i=1000796265197) — Season 4 production sound, dialogue editing/restoration and post-production.
+- [We Don't Always Agree with Ryan & Sterling — Why Get Married?](https://www.youtube.com/watch?v=yFNgXWRKpnU) — dialogue restoration, audio post, sound design, music placement and mix/mastering.
+
+These links illustrate finished productions I worked on. They are not representations that a particular line or speaker in a linked episode was synthetically replaced. No unpublished recordings or voice models are distributed.
 
 ## Production method
 
@@ -19,14 +33,16 @@ Technical notes based on my production practice, documented December 2026. [Port
 5. Edit in Pro Tools or Logic Pro, using RX Advanced as needed. Match the generated section to the surrounding material with measured timing, gain, tonal balance and room tone.
 6. Listen in context, on picture when applicable, and check that edits preserve meaning and performance. Deliver the requested mix and retain a source/reference copy.
 
-## Quality-control checklist
+## Critical listening / audio quality review
 
-- [ ] Correct script, pronunciation and character intent
-- [ ] Natural breaths, emphasis and transitions
-- [ ] No distracting clicks, abrupt level changes, or synthetic artifacts
-- [ ] Match surrounding recording perspective and room tone
-- [ ] Review sync, loudness and true peak against delivery requirements
+- **Timbre and resemblance:** register, formants, resonances, warmth, consistency between phrases.
+- **Performance:** intelligibility, natural emphasis, emotional intent, pacing and pronunciation.
+- **Technical defects:** clicks, clipping, sibilance, room-tone changes, synthetic or metallic artifacts.
+- **Continuity:** transitions between original and replacement material, perspective, gain, sync and coherence.
+- **Delivery:** loudness and true peak against the client specification; final review in context.
 
-Related: [Audio Production Workflows](https://github.com/DellionStudio/audio-production-workflows) · [Parang Folk Song case study](https://github.com/DellionStudio/audio-production-workflows/blob/main/parang-folk-song-case-study.md)
+Use reference-matched listening, A/B comparisons and QC notes to communicate specific corrections to creative teams; prioritize the defects that materially affect the listener rather than overprocessing a natural voice.
 
-Documentation only. No client recordings, cloned voice models, private credentials or proprietary assets are distributed.
+Related: [Audio Production Workflows](https://github.com/DellionStudio/audio-production-workflows) · [Dellion selected work](https://www.dellionmusic.com/portfolio)
+
+Documentation only. No client recordings, voice models, private credentials or proprietary assets are distributed.
